@@ -1,0 +1,10 @@
+[project]
+name = "databricks-common-lib"
+version = "0.1.0"
+description = "Reusable utilities"
+authors = [{name="lakshminc@hotmail.com"}]
+dependencies = []
+
+[build-system]
+requires = ["setuptools", "wheel"]
+build-backend = "setuptools.build_meta"
